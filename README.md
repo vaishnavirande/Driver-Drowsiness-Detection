@@ -33,3 +33,14 @@ python main.py
 ## Author
 
 Vaishnavi Ganesh
+## Normal Detection
+
+![Normal Detection](images/normal_detection.png)
+
+Driver is alert and awake. Eye Aspect Ratio (EAR) remains above the threshold.
+
+## Drowsiness Detection
+
+![Drowsiness Detection](images/drowsy_detection.png)
+
+Driver's eyes remain closed for a certain duration. EAR falls below the threshold and the system generates a warning along with an alarm.
